@@ -8,6 +8,24 @@
 Newest first. Each `## vX.Y.Z` section becomes a GitHub release (zip + Setup.exe)
 and is shipped inside the package as DIALMARQ\DIALMARQ.RLN.
 
+## v3.0.2 (2026-12-25) Straight frames
+
+> The screens show as they should, and marquees keep out of the way
+
+Fixed
+- The setup menu, the help and the caller's page came out torn on a real BBS:
+  the right edge of each frame landed on the next line. The rows were 79
+  columns wide plus a hidden screen-pause mark, and the BBS breaks a line that
+  counts 80. Every screen now stays within 77 columns, the lists and the entry
+  screens too.
+- A marquee now waits two seconds at a menu before it starts. Modules that
+  look for a free channel once a second, such as DIALHOT (HotKeys), could be
+  shut out while a marquee was running.
+- No marquee is drawn while another module holds the caller at a menu and asks
+  not to be disturbed (the boxes of DIAL2FA, for example).
+
+Your marquees, texts and settings stay as they are.
+
 ## v3.0.1 (2026-12-25) Marquee is back
 
 > The 1997 Marquee, rebuilt for The Major BBS v10
