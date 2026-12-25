@@ -1,0 +1,14 @@
+{
+  "name": "DIALMARQ",
+  "description": "DialSoft Marquee: texts that scroll across the menus of The Major BBS v10",
+  "version": "3.0.1",
+  "tag": "DIALMARQ-v3.0.1",
+  "published": "2026-12-25",
+  "setup": "https://github.com/Dialsoft/dialmarq-releases/releases/download/DIALMARQ-v3.0.1/DIALMARQ-v3.0.1-Setup.exe",
+  "setup_size": 346180,
+  "zip": "https://github.com/Dialsoft/dialmarq-releases/releases/download/DIALMARQ-v3.0.1/DIALMARQ-v3.0.1.zip",
+  "zip_size": 74875,
+  "release": "https://github.com/Dialsoft/dialmarq-releases/releases/tag/DIALMARQ-v3.0.1",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialmarq-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialmarq-releases/main/INSTALL.TXT"
+}

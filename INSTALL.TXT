@@ -1,0 +1,49 @@
+DIALMARQ  DialSoft Marquee for The Major BBS v10            Install Guide v3.0.1
+==============================================================================
+Marquee 1.0 to 2.3 by Richard Iglar (1996-1997).
+Version 3 by Marc (Dialsoft) and Claude (Anthropic AI).
+
+INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Run DIALMARQ-v3.0.1-Setup.exe and check the folder (C:\BBSV10).
+   If Windows says "Windows protected your PC", that is because the file is
+   new and unsigned: click "More info", then "Run anyway".
+3. Add a module page for "DIALMARQ Scrolling Text" to the Menu Tree, for
+   example in your Sysop menu.  The BBS only loads a module that has a page,
+   so without it no marquee runs anywhere.
+4. Start the BBS and look for DIALMARQ LOADED in the audit trail.
+5. Pick the new page.  V TOP shows you the sample, O TOP turns it on.
+
+ZIP
+Shut the BBS down, unzip into C:\BBSV10 keeping folders, go on with step 3.
+
+SETUP MENU (needs the SYSOP key and ANSI)
+    L list    A add    E edit    O on or off    V view    R remove
+    T text editor      G graffiti    U read all texts again
+    S settings         H help        X exit
+The name may follow the letter: E TOP.
+
+A marquee has the name of the menu page it runs on, *LOGON for the logon
+screen, or any other name if another marquee leads to it.  Its text is a
+.MAR file in C:\BBSV10\DIALMARQ.  Texts you copy there show up by themselves.
+
+CALLERS TYPE
+    ;stop     marquees off, also on the next call
+    ;start    marquees on
+    ;add ...  put a message on the Graffiti Marquee
+
+COMING FROM MARQUEE 2.X
+Setup replaces DIALMARQ.DLL, .MDF and .MSG and keeps copies in
+DIALMARQ\BACKUP.  Leave DIALMARQ.DAT where it is.  Pick the page and type I:
+your marquees and their texts are copied, turned off, for you to look over.
+The general settings of 2.x are not carried over, so enter those again with S.
+
+GOOD TO KNOW
+- Marquees need ANSI.  RIP callers don't get them unless you allow it.
+- They stop at the first key a caller types and go on at the next prompt, so
+  they stay out of the way of games and /SNOW.
+- After 15 minutes without a key they rest until the next key.
+
+REMOVE IT
+Shut the BBS down, take its page out of the Menu Tree, then Windows
+Settings > Apps > DIALMARQ > Uninstall.
