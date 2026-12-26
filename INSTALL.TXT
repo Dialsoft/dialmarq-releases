@@ -1,11 +1,11 @@
-DIALMARQ  DialSoft Marquee for The Major BBS v10            Install Guide v3.0.2
+DIALMARQ  DialSoft Marquee for The Major BBS v10            Install Guide v3.0.3
 ==============================================================================
 Marquee 1.0 to 2.3 by Richard Iglar (1996-1997).
 Version 3 by Marc (Dialsoft) and Claude (Anthropic AI).
 
 INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Run DIALMARQ-v3.0.2-Setup.exe and check the folder (C:\BBSV10).
+2. Run DIALMARQ-v3.0.3-Setup.exe and check the folder (C:\BBSV10).
    If Windows says "Windows protected your PC", that is because the file is
    new and unsigned: click "More info", then "Run anyway".
 3. Add a module page for "DIALMARQ Scrolling Text" to the Menu Tree, for
